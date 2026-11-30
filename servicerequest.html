@@ -50,13 +50,18 @@
 </ul>
 <section class="requestform">
  <h2>Request this Service</h2>
- <form id="Request Form">
-    <input type="text" placeholder="full name" required>
-    <input type="tel" placeholder="Mobile Number" required>
-    <input type="email" placeholder="Email Address">
-    <input type="text" placeholder="Aadhar Number">
-    <textarea placeholder="Additional Information" 
-    (optional)></textarea>
+ <form id="requestForm">
+    <input type="text"  id="customerName"
+        name="customerName" placeholder="full name" required>
+    <input type="tel" id="mobileNumber"
+        name="mobileNumber"
+        placeholder="Mobile Number"
+        pattern="[0-9]{10}" maxlength="10" required>
+    <input type="email"  id="email"    name="email" placeholder="Email Address">
+   
+    <textarea id="additionalInfo"
+        name="additionalInfo" placeholder="Additional Information (optional)" 
+    ></textarea>
 <button type="submit">Submit Request</button> 
 </form>
 

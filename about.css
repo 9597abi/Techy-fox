@@ -104,3 +104,47 @@ hr{
     text-align: center;
     color: #ccc;
 }
+.footeritem a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footeritem a:hover {
+    color: #dbeafe;
+    transform: translateY(-2px);
+}
+
+/* FOOTER ICONS */
+
+.footeritem a img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 768px) {
+
+    .footer {
+        padding: 25px 20px;
+    }
+
+    .footerrow {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .footeritem {
+        font-size: 15px;
+    }
+
+    .footerlogo img {
+        width: 55px;
+    }
+}

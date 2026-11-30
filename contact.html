@@ -24,17 +24,65 @@
     
     </header>
     <section class="contact">
-        <div class="contactinfo">
-            <h1>Contact Us</h1>
-            <p>Ponneri Thiruvallur</p>
-            <p>+91 9597589840</p>
-            <p>support@techyfox.com</p>
+       
+<div class="contactinfo">
+    <h1>Contact Us</h1>
 
-        </div>
-        <div class="contactform">
-            <input type="text" placeholder="your name">
-            <input type="text" placeholder="your email">
-            <textarea placeholder="your message"></textarea>
-            <button>send message</button>
-        </div>
+    <p>Ponneri, Thiruvallur</p>
+
+    <p>
+        <a href="https://wa.me/919597589840" target="_blank">
+            <img src="https://cdn.simpleicons.org/whatsapp/25D366"
+                 alt="WhatsApp" width="22">
+            +91 9597589840
+        </a>
+    </p>
+
+    <p>
+        <a href="https://www.instagram.com/abishek__tc/"
+           target="_blank">
+            <img src="https://cdn.simpleicons.org/instagram/E4405F"
+                 alt="Instagram" width="22">
+            @abishek__tc
+        </a>
+    </p>
+</div>
+
+       
+<form class="contactform" id="contactForm">
+
+    <input
+        type="text"
+        id="name"
+        name="name"
+        placeholder="your name"
+        required
+    >
+
+    <input
+        type="tel"
+        id="mobile"
+        name="mobile"
+        placeholder="mobile number"
+        pattern="[0-9]{10}"
+        maxlength="10"
+        minlength="10"
+        inputmode="numeric"
+        required
+    >
+
+    <textarea
+        id="message"
+        name="message"
+        placeholder="type your needs and doubts..."
+        required
+    ></textarea>
+
+    <button type="submit">send message</button>
+
+</form>
+
     </section>
+    <script src="contact.js"></script>
+</body>
+</html>
