@@ -147,4 +147,116 @@ header{
 .servicelink:hover{
     transform: scale(1.05);
 }
-    
+    /* RESPONSIVE MOBILE DESIGN */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Mobile screens */
+@media screen and (max-width: 768px) {
+
+    /* Navbar */
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+    }
+
+    .logo img {
+        width: 90px;
+        height: auto;
+    }
+
+    .navlinks {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        padding: 10px 0;
+        margin: 0;
+    }
+
+    .navlinks li {
+        list-style: none;
+    }
+
+    .navlinks a {
+        font-size: 14px;
+    }
+
+    /* Hero section */
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero img {
+        width: 100%;
+        max-width: 350px;
+        margin: 20px auto;
+    }
+
+    /* Services */
+    .services-container,
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        padding: 15px;
+    }
+
+    /* Footer */
+    .footer,
+    .footerrow {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .footeritem {
+        width: 100%;
+    }
+
+    /* General headings */
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+}
+
+/* Very small mobile screens */
+@media screen and (max-width: 400px) {
+    .services-container,
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+}
