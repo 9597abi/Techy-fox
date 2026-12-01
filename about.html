@@ -8,21 +8,24 @@
 </head>
 <body>
     <header>
-        <nav class="navbar">
-            <div class="logo">
-                <a href="index.html">
-                    <img src="logo.jpeg" alt="TechyFox logo">
-                </a>
-            </div>
-            <ul class="navlinks">
-                <li><a href="index.html" >Home</a></li>
-                    <li><a href="services.html">Services</a></li>
-                     <li><a href="about.html">About</a></li>
-                      <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    
-    </header>
+    <nav class="navbar">
+
+        <div class="logo">
+            <a href="index.html">
+                <img src="logo.jpeg" alt="TechyFox Logo">
+            </a>
+        </div>
+
+        <ul class="navlinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="refund-policy.html">Refund Policy</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
      <section class="hero">
 
             <div class="heroimage">
@@ -37,6 +40,62 @@
         </p>
         </div>
     </section>
+
+<!-- Customer Feedback Section -->
+
+<section class="feedback">
+
+    <div class="feedback-heading">
+        <h2>Customer Feedback</h2>
+        <p>Share your experience with TechyFox.</p>
+    </div>
+
+    <form id="feedbackForm">
+
+        <label for="feedbackName">Your Name</label>
+        <input
+            type="text"
+            id="feedbackName"
+            placeholder="Enter your name"
+            maxlength="100"
+            required
+        >
+
+        <label>Your Rating</label>
+        <div class="star-rating">
+            <span data-rating="1">★</span>
+            <span data-rating="2">★</span>
+            <span data-rating="3">★</span>
+            <span data-rating="4">★</span>
+            <span data-rating="5">★</span>
+        </div>
+
+        <input type="hidden" id="feedbackRating" required>
+
+        <label for="feedbackComment">Your Feedback</label>
+        <textarea
+            id="feedbackComment"
+            placeholder="Write your experience here..."
+            maxlength="1000"
+            required
+        ></textarea>
+
+        <button type="submit">Submit Feedback</button>
+
+        <p id="feedbackMessage"></p>
+
+    </form>
+<div class="reviews-section">
+    <h2>Customer Reviews</h2>
+
+    <div id="feedbackSummary"></div>
+
+    <div id="reviewsList">
+        Loading reviews...
+    </div>
+</div>
+</section>
+
     <footer class="footer">
     <div class="footerrow">
 
@@ -45,7 +104,7 @@
             <span>TechyFox</span>
         </div>
 
-        <div class="footeritem">
+        <div class="footeritem">Location:
             Reddy palayam, near govt school
             <br>
             ponneri-601204
@@ -77,5 +136,6 @@
         @2026 Techy Fox. All Rights Reserved.
     </p>
 </footer>
+<script src="about.js"></script>
 </body>
 </html>

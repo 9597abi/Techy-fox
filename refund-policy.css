@@ -1,0 +1,193 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fb;
+    color: #333;
+    padding-top: 100px;
+}
+
+/* Navigation */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 10px 50px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+.logo img {
+    width: 80px;
+}
+
+.navlinks {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.navlinks a {
+    text-decoration: none;
+    color: #333;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.navlinks a:hover {
+    color: #007bff;
+}
+
+/* Policy heading */
+
+.policy-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.policy-hero {
+    text-align: center;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    padding: 55px 25px;
+    border-radius: 15px;
+    margin-bottom: 35px;
+}
+
+.policy-hero h1 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.policy-hero p {
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.policy-hero span {
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+/* Policy sections */
+
+.policy-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.policy-card {
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.policy-card h2 {
+    color: #1d4ed8;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.policy-card p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.policy-card ul {
+    padding-left: 25px;
+    margin-bottom: 15px;
+}
+
+.policy-card li {
+    color: #555;
+    line-height: 1.9;
+}
+
+/* WhatsApp button */
+
+.contact-btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 13px 22px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.contact-btn:hover {
+    background: #1d4ed8;
+}
+
+/* Footer */
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 10px 15px;
+    }
+
+    .logo img {
+        width: 60px;
+    }
+
+    .navlinks {
+        gap: 12px;
+    }
+
+    .navlinks a {
+        font-size: 13px;
+    }
+
+    .policy-container {
+        padding: 15px;
+    }
+
+    .policy-hero {
+        padding: 35px 18px;
+    }
+
+    .policy-hero h1 {
+        font-size: 27px;
+    }
+
+    .policy-card {
+        padding: 20px;
+    }
+
+    .policy-card h2 {
+        font-size: 19px;
+    }
+}
