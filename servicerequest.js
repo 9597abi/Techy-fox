@@ -84,7 +84,7 @@ employment: {
         "Mobile Number"
     ]
 },
-navitiy: {
+nativity: {
         title: "Nativity Certificate",
         description: "Apply for Nativity Certificate.",
         details: [

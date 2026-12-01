@@ -31,7 +31,7 @@ const services=[{
 {
     name:"License",
     price:"1500Rs",
-    id:"license"
+    id:"licence"
 },
 {
     name:"Employment Registration",
