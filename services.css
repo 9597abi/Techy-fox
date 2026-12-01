@@ -42,6 +42,8 @@ header{
     color:#1e293b;
     font-weight:bold;
     transition:.3s;
+    font-size: 18px;
+    font-weight: 600;
 }
 
 .navlinks a:hover{

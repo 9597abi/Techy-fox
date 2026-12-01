@@ -28,6 +28,8 @@ body {
     text-decoration: none;
     color: #222;
     font-weight: bold;
+     font-size: 18px;
+    font-weight: 600;
 }
 
 .hero {
